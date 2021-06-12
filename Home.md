@@ -1,1 +1,3 @@
-Welcome to the CinemaPress wiki!
+# Welcome to the CinemaPress documentation!
+
+Soon all information will appear here.
